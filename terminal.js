@@ -142,7 +142,7 @@ document.addEventListener('DOMContentLoaded', () => {
         if (hash && tabMap[hash]) {
             switchTab(tabMap[hash], false);
         } else {
-            switchTab('Updates', false);
+            switchTab('Projects', false);
         }
     }
 
