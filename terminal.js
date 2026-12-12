@@ -104,6 +104,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const tabMap = {
         updates: 'Updates',
         logs: 'Updates',
+        devlogs: 'Updates',
         projects: 'Projects',
         arsenal: 'Projects',
         experience: 'Experience',
