@@ -1,99 +1,119 @@
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Inter:wght@400;500;600&family=Orbitron:wght@600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="./styles.css">
-    <title>WASTELAND TERMINAL | Shyam Animesh</title>
-    <!-- Browser Tab Icon (Favicon) -->
+    <title>SHYAM ANIMESH // Cyber Survivor &amp; Game Developer</title>
     <link rel="icon" type="image/png" href="./SiteAssets/favicon.png">
-    <!-- Primary Meta Tags -->
-    <meta name="title" content="WASTELAND TERMINAL | Shyam Animesh">
-    <meta name="description" content="Survivor Profile // Game Dev, Systems Architecture & Survival Engineering.">
 
-    <!-- Open Graph -->
+    <meta name="title" content="SHYAM ANIMESH // Cyber Survivor & Game Developer">
+    <meta name="description" content="Futuristic Cyber-Survivor Portfolio // Game Development, Unity, C++, Zombie AI & Gameplay Systems.">
     <meta property="og:type" content="website">
-    <meta property="og:title" content="WASTELAND TERMINAL | Shyam Animesh">
-    <meta property="og:description" content="Survivor Profile // Game Dev, Systems Architecture & Survival Engineering.">
-
-    <!-- Twitter -->
+    <meta property="og:title" content="SHYAM ANIMESH // Cyber Survivor & Game Developer">
+    <meta property="og:description" content="Futuristic Cyber-Survivor Portfolio // Game Development, Unity, C++, Zombie AI & Gameplay Systems.">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="WASTELAND TERMINAL | Shyam Animesh">
-    <meta name="twitter:description" content="Survivor Profile // Game Dev, Systems Architecture & Survival Engineering.">
+    <meta name="twitter:title" content="SHYAM ANIMESH // Cyber Survivor & Game Developer">
+    <meta name="twitter:description" content="Futuristic Cyber-Survivor Portfolio // Game Development, Unity, C++, Zombie AI & Gameplay Systems.">
 </head>
-<body>
+<body class="entry-body">
     <div class="canvas-container">
-        <canvas id="Matrix"></canvas>
-        <script src="./index.js"></script>
+        <canvas id="CyberGrid"></canvas>
     </div>
+    <div class="cyber-vignette"></div>
 
-    <!-- Dust particles overlay -->
-    <div class="dust-overlay" id="dustOverlay"></div>
+    <main class="entry-stage">
+        <section class="hero-armor-card">
+            <div class="hud-corner hud-tl"></div>
+            <div class="hud-corner hud-tr"></div>
+            <div class="hud-corner hud-bl"></div>
+            <div class="hud-corner hud-br"></div>
 
-    <div class="overlay-text">
-        <div class="containerFlex">
-            <div>
-                <p class="GreetingMessage blink-smooth">⚠</p>
+            <div class="hero-status-row">
+                <span class="cyber-pill cyber-pill-cyan">EXO-LINK // ONLINE</span>
+                <span class="cyber-pill cyber-pill-crimson">SECTOR: ZOMBIE OUTBREAK</span>
             </div>
-            <div class="VerticalContainer">
-                <div class="Heading2">SURVIVOR LOG // SHYAM ANIMESH</div>
-                <div class="Code-text textAnim">
-                    Signal detected. Survivor identified.<br />
 
-                    In a world where silence is the loudest warning, I build the systems that keep the lights on.
-                    From zombie AI behavior trees to tower defense fortifications, physics-based drone scouts, 
-                    and survival game architectures — I engineer the code that stands between order and the wasteland.
-                    <br />
-                    I learn by building.
-                    <br />
-                    I build by surviving.
-                    <br />
-                    And I keep going until nothing can break what I've made.
+            <div class="hero-grid">
+                <div class="hero-emblem-col">
+                    <div class="visor-emblem">
+                        <div class="visor-ring"></div>
+                        <div class="visor-core">
+                            <span class="visor-tag">UNIT</span>
+                            <span class="visor-id">SA-01</span>
+                        </div>
+                    </div>
+                    <div class="emblem-caption">SURVIVOR CLASS // ENGINEER</div>
                 </div>
-                <div class="ButtonWrapper containerFlex">
-                    <button class="IntroButtonStyle" id="EnableBtn">
-                        <span class="ButtonText">ENTER BUNKER</span>
-                    </button>
-                    <div>
-                        <span class="HiddenText textAnim" id="text"></span><span class="cursor blink-rapid" style="color:#FF6A00">▄</span>
+
+                <div class="hero-content-col">
+                    <div class="hero-kicker">OPERATIVE DOSSIER // 2026</div>
+                    <h1 class="hero-title">SHYAM ANIMESH</h1>
+                    <div class="hero-subtitle">GAME DEVELOPER &bull; SYSTEMS ARCHITECT &bull; ZOMBIE AI ENGINEER</div>
+
+                    <p class="hero-bio">
+                        When the dead rise and systems collapse, only clean architecture survives.
+                        I engineer gameplay systems, autonomous zombie AI, physics-driven recon drones,
+                        and C++ state machines built for high-stakes survival worlds.
+                    </p>
+
+                    <div class="hero-metrics">
+                        <div class="metric-chip">
+                            <span class="metric-label">PRIMARY ENGINE</span>
+                            <span class="metric-value">UNITY / C#</span>
+                        </div>
+                        <div class="metric-chip">
+                            <span class="metric-label">CORE LANGUAGE</span>
+                            <span class="metric-value">C++ / C#</span>
+                        </div>
+                        <div class="metric-chip">
+                            <span class="metric-label">ACTIVE MISSION</span>
+                            <span class="metric-value">ZOMBIE TD</span>
+                        </div>
+                    </div>
+
+                    <div class="hero-actions">
+                        <button class="cyber-btn cyber-btn-primary" id="EngageBtn">
+                            <span class="cyber-btn-glow"></span>
+                            <span class="cyber-btn-text">ENTER ARSENAL</span>
+                            <span class="cyber-btn-arrow">&raquo;</span>
+                        </button>
+                        <a href="./site.html#projects" class="cyber-btn cyber-btn-ghost">
+                            <span class="cyber-btn-text">VIEW PROJECTS</span>
+                        </a>
+                        <span class="engage-status" id="engageStatus"></span>
                     </div>
                 </div>
-                <script>
-                    const enableBtn = document.getElementById('EnableBtn');
-                    const enterTextElement = document.getElementById('text');
-                    const enterPhrase = "Initializing shelter systems...";
-                    let enterIndex = 0;
-
-                    let booting = false;
-                    function startBoot() {
-                        if (booting) return;
-                        booting = true;
-                        enterTextElement.style.display = 'inline';
-                        typeEnter();
-                    }
-
-                    enableBtn.addEventListener('click', startBoot);
-                    window.addEventListener('keydown', (e) => {
-                        if (e.key === 'Enter' || e.key === ' ') {
-                            startBoot();
-                        }
-                    });
-
-                    function typeEnter() {
-                        if (enterIndex < enterPhrase.length) {
-                            enterTextElement.textContent += enterPhrase.charAt(enterIndex);
-                            enterIndex++;
-                            setTimeout(typeEnter, 60);
-                        } else {
-                            setTimeout(() => {
-                                window.location.href = 'site.html';
-                            }, 150);
-                        }
-                    }
-                </script>
             </div>
-        </div>
-    </div>
+        </section>
+    </main>
 
+    <script src="./index.js"></script>
+    <script>
+        const engageBtn = document.getElementById('EngageBtn');
+        const engageStatus = document.getElementById('engageStatus');
+        let launching = false;
+
+        function launchInterface() {
+            if (launching) return;
+            launching = true;
+            engageStatus.textContent = 'SYNCING NEURAL HUD...';
+            engageStatus.classList.add('active');
+            setTimeout(() => {
+                window.location.href = 'site.html';
+            }, 320);
+        }
+
+        engageBtn.addEventListener('click', launchInterface);
+        window.addEventListener('keydown', (e) => {
+            if (e.key === 'Enter' || e.key === ' ') {
+                launchInterface();
+            }
+        });
+    </script>
 </body>
 </html>

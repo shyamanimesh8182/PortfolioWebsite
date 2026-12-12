@@ -4,621 +4,576 @@
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Inter:wght@400;500;600&family=Orbitron:wght@600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="./styles.css">
-    <title>WASTELAND TERMINAL | Shyam Animesh - Game Developer & Survival Engineer</title>
-    
-    <!-- Browser Tab Icon (Favicon) -->
+    <title>SHYAM ANIMESH // Cyber Survivor Arsenal</title>
     <link rel="icon" type="image/png" href="./SiteAssets/favicon.png">
-    
-    <!-- Primary Meta Tags -->
-    <meta name="title" content="WASTELAND TERMINAL | Shyam Animesh">
-    <meta name="description" content="Survivor Profile // Game Dev, Unity, C#, AI Systems & Survival Engineering.">
 
-    <!-- Open Graph -->
-    <meta property="og:type" content="website">
-    <meta property="og:title" content="WASTELAND TERMINAL | Shyam Animesh - Game Developer">
-    <meta property="og:description" content="Survivor Profile // Game Dev, Unity, C#, AI Systems & Survival Engineering.">
-
-    <!-- Twitter -->
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="WASTELAND TERMINAL | Shyam Animesh - Game Developer">
-    <meta name="twitter:description" content="Survivor Profile // Game Dev, Unity, C#, AI Systems & Survival Engineering.">
+    <meta name="title" content="SHYAM ANIMESH // Cyber Survivor Arsenal">
+    <meta name="description" content="Futuristic Cyber-Survivor Portfolio // Game Development, Unity, C++, Zombie AI & Gameplay Systems.">
 </head>
 <body>
 
-    <!-- STICKY TERMINAL COMMAND HEADER -->
-    <header class="terminal-nav-header">
-        <div class="grid-container">
-            <div class="grid-item-left">
-                <span style="font-size:24px; color:var(--term-amber);" class="blink-rapid">☢</span>
-                <div class="term-brand">
-                    <span class="term-brand-title">WASTELAND TERMINAL</span>
-                    <span class="term-brand-sub">ANIMESH // GAME DEV &bull; UNITY &bull; C# &bull; SURVIVAL SYSTEMS</span>
+    <!-- STICKY CYBER HUD HEADER -->
+    <header class="cyber-header">
+        <div class="header-inner">
+            <a href="./index.html" class="brand-cluster" title="Return to Entry Visor">
+                <div class="brand-hex">SA</div>
+                <div class="brand-text">
+                    <span class="brand-name">SHYAM ANIMESH</span>
+                    <span class="brand-role">CYBER SURVIVOR // GAME SYSTEMS ENGINEER</span>
                 </div>
-            </div>
-            <nav class="grid-item-right" aria-label="Terminal Navigation">
-                <div class="radiation-meter">
-                    <span>RAD:</span>
-                    <div class="rad-bar">
-                        <div class="rad-segment active"></div>
-                        <div class="rad-segment active"></div>
-                        <div class="rad-segment active"></div>
-                        <div class="rad-segment"></div>
-                        <div class="rad-segment"></div>
-                    </div>
+            </a>
+
+            <nav class="nav-cluster" aria-label="Primary Navigation">
+                <div class="hud-telemetry">
+                    <span class="pulse-dot"></span>
+                    <span id="telemetryReadout">EXO-SYNC 99.4%</span>
                 </div>
-                <button class="IntroButtonStyle-selected nav-btn" data-target="Updates" title="Press 1 or U">
-                    <span class="ButtonText"><span class="term-key">[1]</span> LOGS</span>
+                <button class="nav-tab active" data-target="Updates" title="Press 1 or U">
+                    <span class="nav-idx">01</span> COMBAT LOGS
                 </button>
-                <button class="IntroButtonStyle nav-btn" data-target="Projects" title="Press 2 or P">
-                    <span class="ButtonText"><span class="term-key">[2]</span> ARSENAL</span>
+                <button class="nav-tab" data-target="Projects" title="Press 2 or P">
+                    <span class="nav-idx">02</span> ARSENAL
                 </button>
-                <button class="IntroButtonStyle nav-btn" data-target="Experience" title="Press 3 or E">
-                    <span class="ButtonText"><span class="term-key">[3]</span> FIELD OPS</span>
+                <button class="nav-tab" data-target="Experience" title="Press 3 or E">
+                    <span class="nav-idx">03</span> TRAINING &amp; TECH
                 </button>
-                <button class="IntroButtonStyle nav-btn" data-target="AboutMe" title="Press 4 or A">
-                    <span class="ButtonText"><span class="term-key">[4]</span> SURVIVOR</span>
+                <button class="nav-tab" data-target="AboutMe" title="Press 4 or A">
+                    <span class="nav-idx">04</span> OPERATIVE
                 </button>
             </nav>
         </div>
     </header>
 
-    <main class="content-wrapper">
+    <main class="cyber-main">
 
         <!-- =================================================================
-             TAB 1: UPDATES & DEV LOGS
+             TAB 1: COMBAT LOGS (DEV UPDATES)
              ================================================================= -->
         <section id="Updates" class="content-section active">
-            <div class="cli-header-bar">
-                <span class="cli-prompt-path">$ Bunker\Logs></span>
-                <span class="cli-prompt-cmd">cat survivor_broadcast.log --all</span>
+            <div class="section-banner">
+                <div>
+                    <div class="section-kicker">MISSION TELEMETRY // DEV FEED</div>
+                    <h1 class="section-heading">COMBAT &amp; DEVELOPMENT LOGS</h1>
+                </div>
+                <div class="section-meta">5 ACTIVE RECORDS</div>
             </div>
 
-            <!-- LOG ENTRY 1 -->
-            <article class="dossier-card">
-                <div class="dossier-header">
+            <!-- LOG 1 -->
+            <article class="cyber-card card-crimson">
+                <div class="card-top">
                     <div>
-                        <div class="dossier-id">// BROADCAST-001 // ACTIVE DEVELOPMENT</div>
-                        <h2 class="dossier-title">Zombie Tower Defense — Building the Last Stand</h2>
+                        <div class="card-code">LOG-01 // PRIMARY MISSION</div>
+                        <h2 class="card-title">Zombie Tower Defense — Building the Last Stand</h2>
+                        <div class="card-subtitle">Unity &bull; C# &bull; Autonomous Horde AI &amp; Defense Grid</div>
                     </div>
-                    <div class="dossier-date">STATUS: IN DEVELOPMENT</div>
+                    <span class="card-status status-active">IN DEVELOPMENT</span>
                 </div>
 
-                <div class="badge-group">
-                    <span class="term-badge term-badge-accent">Unity</span>
-                    <span class="term-badge term-badge-accent">C#</span>
-                    <span class="term-badge">Zombie AI</span>
-                    <span class="term-badge">Tower Defense</span>
-                    <span class="term-badge term-badge-danger">PRIORITY: CRITICAL</span>
+                <div class="tag-row">
+                    <span class="cyber-tag tag-cyan">Unity</span>
+                    <span class="cyber-tag tag-cyan">C#</span>
+                    <span class="cyber-tag tag-crimson">Zombie AI</span>
+                    <span class="cyber-tag">EQS</span>
+                    <span class="cyber-tag">Object Pooling</span>
                 </div>
 
-                <p class="paragraphText_New">
-                    The dead don't rest, and neither do I. Currently building a zombie-themed tower defense game where players must fortify positions and defend against relentless waves of the undead. Every system — from AI pathfinding to wave spawning — is built for survival.
+                <p class="cyber-body">
+                    Currently engineering a zombie-themed tower defense game where players fortify defensive perimeters against relentless undead waves. Every core subsystem — from tactical AI target scoring to wave dispatching — is built for clean scalability and zero frame drops.
                 </p>
 
-                <div class="dossier-section-label">Combat Systems Online</div>
-                <ul class="dossier-bullet-list">
-                    <li><strong>Environment Query System (EQS):</strong> Zombie AI uses EQS for intelligent target and position scoring — they don't just shamble, they hunt.</li>
-                    <li><strong>NavMesh Agent + Surface:</strong> Dynamic pathfinding across destructible and changing terrain using Unity's NavMesh system.</li>
-                    <li><strong>State Machine Architecture:</strong> Clean, extensible zombie and tower behaviour with state machines (Idle → Chase → Attack) for predictable yet dangerous AI.</li>
-                    <li><strong>Event-Driven Communication:</strong> Decoupled gameplay systems — waves, towers, enemies, UI all communicate through a central event bus without direct references.</li>
-                    <li><strong>Object Pooling:</strong> Zero GC churn. Zombies and projectiles are recycled, not destroyed — because in the wasteland, nothing goes to waste.</li>
+                <div class="sub-heading">Combat Subsystems Online</div>
+                <ul class="cyber-list">
+                    <li><strong>Environment Query System (EQS):</strong> Zombies score surrounding targets and tactical positions dynamically rather than wandering blindly.</li>
+                    <li><strong>NavMesh Agent &amp; Surface:</strong> Real-time pathfinding across evolving defense layouts and obstacles.</li>
+                    <li><strong>State Machine Architecture:</strong> Modular zombie and tower states (Idle &rarr; Chase &rarr; Attack) for crisp, extensible behavior.</li>
+                    <li><strong>Event-Driven Communication:</strong> Waves, towers, enemies, and HUD operate via decoupled event channels.</li>
+                    <li><strong>Object Pooling:</strong> Zombies and projectiles are recycled from preallocated pools to eliminate runtime GC spikes.</li>
                 </ul>
             </article>
 
-            <!-- LOG ENTRY 2 -->
-            <article class="dossier-card">
-                <div class="dossier-header">
+            <!-- LOG 2 -->
+            <article class="cyber-card">
+                <div class="card-top">
                     <div>
-                        <div class="dossier-id">// BROADCAST-002 // SYSTEMS ARCHITECTURE</div>
-                        <h2 class="dossier-title">Console State Machine — Command & Control in C++</h2>
+                        <div class="card-code">LOG-02 // SYSTEMS ARCHITECTURE</div>
+                        <h2 class="card-title">Console State Machine — C++ Command Core</h2>
+                        <div class="card-subtitle">Modern C++ &bull; Smart Pointers &bull; Abstract Interfaces</div>
                     </div>
-                    <div class="dossier-date">STATUS: OPERATIONAL</div>
+                    <span class="card-status">OPERATIONAL</span>
                 </div>
 
-                <div class="badge-group">
-                    <span class="term-badge term-badge-accent">C++</span>
-                    <span class="term-badge">State Machines</span>
-                    <span class="term-badge">Abstract Interfaces</span>
-                    <span class="term-badge">Smart Pointers</span>
+                <div class="tag-row">
+                    <span class="cyber-tag tag-cyan">C++</span>
+                    <span class="cyber-tag">std::unique_ptr</span>
+                    <span class="cyber-tag">Factory Pattern</span>
+                    <span class="cyber-tag">State Machine</span>
                 </div>
 
-                <p class="paragraphText_New">
-                    When the world ends, you need clean command structures. Designed a state machine (Idle, Follow, Attack, Quit) in C++ using abstract state interfaces, factory functions, and <code>std::unique_ptr</code> ownership semantics.
+                <p class="cyber-body">
+                    Designed a deterministic state machine (Idle, Follow, Attack, Quit) in C++ using an abstract state interface, a factory function, and strict <code>std::unique_ptr</code> ownership.
                 </p>
-                <ul class="dossier-bullet-list">
-                    <li>States return the next state, the machine performs transitions — separation of concerns even in the apocalypse.</li>
-                    <li>Forced transitions for mission-critical events (quit, mission failed) with outcome reporting.</li>
-                    <li>Tested through turn-based console simulation — a war room in your terminal.</li>
+                <ul class="cyber-list">
+                    <li>States return the next state while the machine executes transitions cleanly.</li>
+                    <li>Single input layer updates shared context flags with forced transitions for mission-critical events (quit, mission failed).</li>
+                    <li>Verified through turn-based simulation runs and mission-outcome reporting.</li>
                 </ul>
             </article>
 
-            <!-- LOG ENTRY 3 -->
-            <article class="dossier-card">
-                <div class="dossier-header">
+            <!-- LOG 3 -->
+            <article class="cyber-card">
+                <div class="card-top">
                     <div>
-                        <div class="dossier-id">// BROADCAST-003 // FIELD DEPLOYED</div>
-                        <h2 class="dossier-title">3D Platformer — Published on Itch.io</h2>
+                        <div class="card-code">LOG-03 // FIELD DEPLOYMENT</div>
+                        <h2 class="card-title">3D Platformer — Shipped on Itch.io</h2>
+                        <div class="card-subtitle">Unity &bull; C# &bull; ProBuilder Level Design</div>
                     </div>
-                    <div class="dossier-date">STATUS: DEPLOYED</div>
+                    <span class="card-status status-gold">DEPLOYED</span>
                 </div>
 
-                <div class="badge-group">
-                    <span class="term-badge term-badge-accent">Unity</span>
-                    <span class="term-badge term-badge-accent">C#</span>
-                    <span class="term-badge">ProBuilder</span>
-                    <span class="term-badge">Published</span>
+                <div class="tag-row">
+                    <span class="cyber-tag tag-cyan">Unity</span>
+                    <span class="cyber-tag tag-cyan">C#</span>
+                    <span class="cyber-tag">ProBuilder</span>
+                    <span class="cyber-tag">Itch.io</span>
                 </div>
 
-                <p class="paragraphText_New">
-                    Designed and published a 3D platformer on Itch.io. Custom player movement systems, camera controllers, and level designs built with ProBuilder — proof that even in the wasteland, we can still play.
+                <p class="cyber-body">
+                    Designed, built, and published a 3D platformer on Itch.io featuring custom player movement mechanics, tuned camera controllers, and rapid-iterated 3D level geometry sculpted in ProBuilder.
                 </p>
             </article>
 
-            <!-- LOG ENTRY 4 -->
-            <article class="dossier-card">
-                <div class="dossier-header">
+            <!-- LOG 4 -->
+            <article class="cyber-card">
+                <div class="card-top">
                     <div>
-                        <div class="dossier-id">// BROADCAST-004 // RECON DRONE</div>
-                        <h2 class="dossier-title">Rigid-Body Drone Simulator — Eyes in the Sky</h2>
+                        <div class="card-code">LOG-04 // RECON SIMULATION</div>
+                        <h2 class="card-title">Rigid-Body Drone Simulator — Physics Flight Model</h2>
+                        <div class="card-subtitle">Unity &bull; Rigidbody Forces &bull; Aerodynamic Torque</div>
                     </div>
-                    <div class="dossier-date">STATUS: OPERATIONAL</div>
+                    <span class="card-status">OPERATIONAL</span>
                 </div>
 
-                <div class="badge-group">
-                    <span class="term-badge term-badge-accent">Unity</span>
-                    <span class="term-badge">Rigidbody Physics</span>
-                    <span class="term-badge">Force Vectors</span>
+                <div class="tag-row">
+                    <span class="cyber-tag tag-cyan">Unity</span>
+                    <span class="cyber-tag">Rigidbody Physics</span>
+                    <span class="cyber-tag">Force Vectors</span>
                 </div>
 
-                <p class="paragraphText_New">
-                    When you can't go outside, send a drone. Implemented physics-based drone flight using Rigidbody forces and scripted upward force vectors to simulate lift, torque, and mass effects. Essential recon technology for any survivor camp.
+                <p class="cyber-body">
+                    Built a physics-driven drone flight simulator using Unity Rigidbody forces and scripted upward thrust vectors to model lift, torque, and mass inertia with authentic physical response.
                 </p>
             </article>
 
-            <!-- LOG ENTRY 5 -->
-            <article class="dossier-card">
-                <div class="dossier-header">
+            <!-- LOG 5 -->
+            <article class="cyber-card">
+                <div class="card-top">
                     <div>
-                        <div class="dossier-id">// BROADCAST-005 // ALTERNATE ENGINE</div>
-                        <h2 class="dossier-title">2D Platformer — Godot Expedition</h2>
+                        <div class="card-code">LOG-05 // MULTI-ENGINE EXPEDITION</div>
+                        <h2 class="card-title">2D Platformer — Godot &amp; GDScript</h2>
+                        <div class="card-subtitle">Godot Engine &bull; Hierarchical Scene-Node Architecture</div>
                     </div>
-                    <div class="dossier-date">STATUS: DEPLOYED</div>
+                    <span class="card-status status-gold">DEPLOYED</span>
                 </div>
 
-                <div class="badge-group">
-                    <span class="term-badge term-badge-accent">Godot</span>
-                    <span class="term-badge">GDScript</span>
-                    <span class="term-badge">Published</span>
+                <div class="tag-row">
+                    <span class="cyber-tag tag-cyan">Godot</span>
+                    <span class="cyber-tag">GDScript</span>
+                    <span class="cyber-tag">Itch.io</span>
                 </div>
 
-                <p class="paragraphText_New">
-                    Diversifying the survival toolkit. Developed and published a 2D side-scrolling platformer using Godot and GDScript. Organized game states and runtime logic with a hierarchical scene-node structure — a different engine, the same survival instincts.
+                <p class="cyber-body">
+                    Developed and published a 2D side-scrolling platformer in Godot, structuring game states and core runtime logic through a clean hierarchical scene-node tree.
                 </p>
             </article>
         </section>
 
         <!-- =================================================================
-             TAB 2: TECHNICAL PROJECTS (ARSENAL)
+             TAB 2: ARSENAL (PROJECTS)
              ================================================================= -->
         <section id="Projects" class="content-section">
-            <div class="cli-header-bar">
-                <span class="cli-prompt-path">$ Bunker\Arsenal></span>
-                <span class="cli-prompt-cmd">ls -la --weapons-manifest</span>
+            <div class="section-banner">
+                <div>
+                    <div class="section-kicker">WEAPONS &amp; SYSTEMS MANIFEST</div>
+                    <h1 class="section-heading">ENGINEERING ARSENAL</h1>
+                </div>
+                <div class="section-meta">5 SYSTEMS</div>
             </div>
 
-            <!-- QUICK JUMP DIRECTORY -->
-            <div class="terminal-toc">
-                <div class="toc-title">// WEAPONS CACHE DIRECTORY (CLICK TO JUMP)</div>
-                <div class="toc-grid">
-                    <a href="#proj-zombie-td" class="toc-link"><span class="toc-tag">[Unity/C#]</span> Zombie Tower Defense</a>
-                    <a href="#proj-state-machine" class="toc-link"><span class="toc-tag">[C++]</span> Console State Machine</a>
-                    <a href="#proj-3d-platformer" class="toc-link"><span class="toc-tag">[Unity]</span> 3D Platformer</a>
-                    <a href="#proj-drone" class="toc-link"><span class="toc-tag">[Unity]</span> Rigid-Body Drone Simulator</a>
-                    <a href="#proj-2d-platformer" class="toc-link"><span class="toc-tag">[Godot]</span> 2D Platformer</a>
+            <!-- QUICK JUMP -->
+            <div class="quick-index">
+                <a href="#proj-zombie-td" class="quick-link">
+                    <span>Zombie Tower Defense</span>
+                    <span class="quick-link-badge">UNITY / C#</span>
+                </a>
+                <a href="#proj-state-machine" class="quick-link">
+                    <span>Console State Machine</span>
+                    <span class="quick-link-badge">C++</span>
+                </a>
+                <a href="#proj-3d-platformer" class="quick-link">
+                    <span>3D Platformer</span>
+                    <span class="quick-link-badge">DEPLOYED</span>
+                </a>
+                <a href="#proj-drone" class="quick-link">
+                    <span>Rigid-Body Drone Sim</span>
+                    <span class="quick-link-badge">PHYSICS</span>
+                </a>
+                <a href="#proj-2d-platformer" class="quick-link">
+                    <span>2D Platformer</span>
+                    <span class="quick-link-badge">GODOT</span>
+                </a>
+            </div>
+
+            <!-- FILTERS -->
+            <div class="arsenal-toolbar">
+                <span style="font-family:var(--font-ui); font-size:12px; letter-spacing:1.5px; color:var(--cyber-cyan); font-weight:700;">FILTER LOADOUT:</span>
+                <div class="filter-bar">
+                    <button class="filter-btn active" data-filter="all">ALL SYSTEMS (5)</button>
+                    <button class="filter-btn" data-filter="ai">AI &amp; GAMEPLAY (2)</button>
+                    <button class="filter-btn" data-filter="physics">PHYSICS &amp; SIM (1)</button>
+                    <button class="filter-btn" data-filter="published">DEPLOYED (2)</button>
                 </div>
             </div>
 
-            <!-- FILTER CONTROLS -->
-            <div class="projects-control-bar">
-                <div style="font-family:var(--font-mono); font-size:12px; color:var(--term-amber-dim);">// FILTER BY SURVIVAL DOMAIN:</div>
-                <div class="filter-group">
-                    <button class="filter-btn active" data-filter="all">[ALL SYSTEMS // 5]</button>
-                    <button class="filter-btn" data-filter="ai">[AI & GAMEPLAY // 2]</button>
-                    <button class="filter-btn" data-filter="physics">[PHYSICS & SIMULATION // 1]</button>
-                    <button class="filter-btn" data-filter="published">[FIELD DEPLOYED // 2]</button>
-                </div>
-            </div>
-
-            <!-- PROJECT 1: ZOMBIE TOWER DEFENSE -->
-            <article id="proj-zombie-td" class="dossier-card project-card" data-category="ai">
-                <div class="dossier-header">
+            <!-- PROJECT 1 -->
+            <article id="proj-zombie-td" class="cyber-card card-crimson project-card" data-category="ai">
+                <div class="card-top">
                     <div>
-                        <div class="dossier-id">// WEAPON_ID: SURVIVAL-01 // PRIMARY ARMAMENT</div>
-                        <h2 class="dossier-title">Zombie Tower Defense Game</h2>
-                        <div class="dossier-subtitle">Unity &bull; C# &mdash; Survival Architecture</div>
+                        <div class="card-code">SYS-01 // PRIMARY COMBAT ARCHITECTURE</div>
+                        <h2 class="card-title">Zombie Tower Defense Game</h2>
+                        <div class="card-subtitle">Unity &bull; C# &bull; EQS &bull; NavMesh &bull; Event Bus</div>
                     </div>
-                    <div class="dossier-date">In Development</div>
+                    <span class="card-status status-active">IN DEVELOPMENT</span>
                 </div>
 
-                <div class="badge-group">
-                    <span class="term-badge term-badge-accent">Unity</span>
-                    <span class="term-badge term-badge-accent">C#</span>
-                    <span class="term-badge">Environment Query System</span>
-                    <span class="term-badge">NavMesh Agent</span>
-                    <span class="term-badge">State Machines</span>
-                    <span class="term-badge">Event Bus</span>
-                    <span class="term-badge">Object Pooling</span>
+                <div class="tag-row">
+                    <span class="cyber-tag tag-cyan">Unity</span>
+                    <span class="cyber-tag tag-cyan">C#</span>
+                    <span class="cyber-tag tag-crimson">Environment Query System</span>
+                    <span class="cyber-tag">NavMesh Agent</span>
+                    <span class="cyber-tag">State Machines</span>
+                    <span class="cyber-tag">Object Pooling</span>
                 </div>
 
-                <p class="paragraphText_New">
-                    A zombie-themed tower defense game where players defend against waves of the undead. This project demonstrates core game architecture principles: AI navigation, state-driven behavior, event-driven decoupling, and memory-efficient object management.
+                <p class="cyber-body">
+                    A zombie-themed tower defense game where players defend against waves of the undead. Built around modular game architecture: tactical AI scoring, dynamic navigation, decoupled event messaging, and zero-allocation pooling.
                 </p>
 
-                <div class="dossier-section-label">Architecture Pipeline</div>
-                <div class="pipeline-flow">
-                    <span class="pipeline-node">Wave Spawner</span>
-                    <span class="pipeline-arrow">&rarr;</span>
-                    <span class="pipeline-node">Object Pool</span>
-                    <span class="pipeline-arrow">&rarr;</span>
-                    <span class="pipeline-node">EQS Target Scoring</span>
-                    <span class="pipeline-arrow">&rarr;</span>
-                    <span class="pipeline-node pipeline-node-active">NavMesh Pathfinding</span>
-                    <span class="pipeline-arrow">&rarr;</span>
-                    <span class="pipeline-node">State Machine (Idle/Chase/Attack)</span>
-                    <span class="pipeline-arrow">&rarr;</span>
-                    <span class="pipeline-node">Event Bus Dispatch</span>
-                    <span class="pipeline-arrow">&rarr;</span>
-                    <span class="pipeline-node">UI & Score Update</span>
+                <div class="sub-heading">Execution Pipeline</div>
+                <div class="pipeline-track">
+                    <span class="pipe-node">Wave Spawner</span>
+                    <span class="pipe-arrow">&rarr;</span>
+                    <span class="pipe-node">Object Pool</span>
+                    <span class="pipe-arrow">&rarr;</span>
+                    <span class="pipe-node">EQS Scoring</span>
+                    <span class="pipe-arrow">&rarr;</span>
+                    <span class="pipe-node highlight">NavMesh Pathfinding</span>
+                    <span class="pipe-arrow">&rarr;</span>
+                    <span class="pipe-node">FSM (Idle/Chase/Attack)</span>
+                    <span class="pipe-arrow">&rarr;</span>
+                    <span class="pipe-node">Event Bus</span>
+                    <span class="pipe-arrow">&rarr;</span>
+                    <span class="pipe-node">HUD Telemetry</span>
                 </div>
 
-                <div class="dossier-section-label">Engineering Decisions</div>
-                <ul class="dossier-bullet-list">
-                    <li><strong>EQS for AI:</strong> Zombies evaluate nearby targets and positions using a scoring system — not random wandering, but calculated threat assessment.</li>
-                    <li><strong>NavMesh Surface:</strong> Dynamic pathfinding grid that updates with the game world, allowing AI to route around obstacles and player-placed towers.</li>
-                    <li><strong>State Machine Pattern:</strong> Clean separation of behavior states (Idle → Chase → Attack) with extensible transition logic.</li>
-                    <li><strong>Event-Driven Architecture:</strong> Systems communicate through events — waves don't know about UI, towers don't know about score. Zero coupling.</li>
-                    <li><strong>Object Pooling:</strong> Zombies and projectiles are recycled from pools, eliminating runtime garbage collection spikes.</li>
+                <div class="sub-heading">Engineering Decisions</div>
+                <ul class="cyber-list">
+                    <li><strong>EQS Target Scoring:</strong> Zombies evaluate surrounding targets and positions to pick optimal attack vectors.</li>
+                    <li><strong>NavMesh Surface:</strong> Dynamic pathfinding grid adapting to placed defenses and terrain obstacles.</li>
+                    <li><strong>State Machine Pattern:</strong> Clean behavior isolation (Idle, Chase, Attack) for rapid enemy and tower expansion.</li>
+                    <li><strong>Event-Driven Architecture:</strong> Zero direct coupling between wave managers, towers, enemies, and UI.</li>
+                    <li><strong>Object Pooling:</strong> Reuses zombie and projectile instances to prevent runtime garbage collection stutters.</li>
                 </ul>
             </article>
 
-            <!-- PROJECT 2: STATE MACHINE -->
-            <article id="proj-state-machine" class="dossier-card project-card" data-category="ai">
-                <div class="dossier-header">
+            <!-- PROJECT 2 -->
+            <article id="proj-state-machine" class="cyber-card project-card" data-category="ai">
+                <div class="card-top">
                     <div>
-                        <div class="dossier-id">// WEAPON_ID: SYSTEMS-01 // C++ ENGINEERING</div>
-                        <h2 class="dossier-title">Console State Machine</h2>
-                        <div class="dossier-subtitle">C++ &mdash; Abstract Interfaces &bull; Smart Pointers &bull; Factory Pattern</div>
+                        <div class="card-code">SYS-02 // LOW-LEVEL C++ AI</div>
+                        <h2 class="card-title">Console State Machine</h2>
+                        <div class="card-subtitle">C++ &bull; Abstract Interfaces &bull; std::unique_ptr &bull; Factory Pattern</div>
                     </div>
-                    <div class="dossier-date">Completed</div>
+                    <span class="card-status">COMPLETED</span>
                 </div>
 
-                <div class="badge-group">
-                    <span class="term-badge term-badge-accent">C++</span>
-                    <span class="term-badge">State Machine</span>
-                    <span class="term-badge">Abstract Interfaces</span>
-                    <span class="term-badge">std::unique_ptr</span>
-                    <span class="term-badge">Factory Pattern</span>
+                <div class="tag-row">
+                    <span class="cyber-tag tag-cyan">C++</span>
+                    <span class="cyber-tag">State Machine</span>
+                    <span class="cyber-tag">Abstract Interfaces</span>
+                    <span class="cyber-tag">std::unique_ptr</span>
                 </div>
 
-                <p class="paragraphText_New">
-                    A clean, extensible state machine implementation in C++ demonstrating modern ownership semantics, abstract interfaces, and separation of concerns. States (Idle, Follow, Attack, Quit) return the next state while the machine manages transitions.
+                <p class="cyber-body">
+                    Extensible state machine architecture in C++ featuring Idle, Follow, Attack, and Quit states. Built with an abstract state interface, factory instantiation, and deterministic smart-pointer ownership.
                 </p>
 
-                <ul class="dossier-bullet-list">
-                    <li><strong>Ownership Semantics:</strong> <code>std::unique_ptr</code> manages state lifetime — no memory leaks in the wasteland.</li>
-                    <li><strong>Separation of Concerns:</strong> States handle logic, the machine handles transitions, input updates shared context flags.</li>
-                    <li><strong>Forced Transitions:</strong> Mission-critical events (quit, mission failed) can force state changes and report outcomes.</li>
-                    <li><strong>Console Simulation:</strong> Turn-based testing validates all state transition paths.</li>
+                <ul class="cyber-list">
+                    <li><strong>Ownership Semantics:</strong> <code>std::unique_ptr</code> guarantees leak-free state transitions.</li>
+                    <li><strong>Separated Responsibilities:</strong> States compute next-state intent, the machine handles transitions, and a single input layer updates shared context flags.</li>
+                    <li><strong>Forced Transitions:</strong> Supports immediate overrides (quit, mission failed) with full mission-outcome reporting.</li>
                 </ul>
-                <p class="paragraphText_New" style="margin-top:14px;">
-                    <a href="https://github.com/shyamanimesh8182/Console_StateMachine_CPP" target="_blank" rel="noopener">&gt; View Source Repository on GitHub &rarr;</a>
-                </p>
+
+                <a href="https://github.com/shyamanimesh8182/Console_StateMachine_CPP" target="_blank" rel="noopener" class="repo-cta">
+                    View Repository on GitHub &rarr;
+                </a>
             </article>
 
-            <!-- PROJECT 3: 3D PLATFORMER -->
-            <article id="proj-3d-platformer" class="dossier-card project-card" data-category="published">
-                <div class="dossier-header">
+            <!-- PROJECT 3 -->
+            <article id="proj-3d-platformer" class="cyber-card project-card" data-category="published">
+                <div class="card-top">
                     <div>
-                        <div class="dossier-id">// WEAPON_ID: DEPLOYED-01 // PUBLISHED</div>
-                        <h2 class="dossier-title">3D Platformer Game</h2>
-                        <div class="dossier-subtitle">Unity &bull; C# &bull; ProBuilder &mdash; Published on Itch.io</div>
+                        <div class="card-code">SYS-03 // DEPLOYED TITLE</div>
+                        <h2 class="card-title">3D Platformer Game</h2>
+                        <div class="card-subtitle">Unity &bull; C# &bull; ProBuilder &bull; Published on Itch.io</div>
                     </div>
-                    <div class="dossier-date">Deployed</div>
+                    <span class="card-status status-gold">PUBLISHED</span>
                 </div>
 
-                <div class="badge-group">
-                    <span class="term-badge term-badge-accent">Unity</span>
-                    <span class="term-badge term-badge-accent">C#</span>
-                    <span class="term-badge">ProBuilder</span>
-                    <span class="term-badge term-badge-amber">PUBLISHED</span>
+                <div class="tag-row">
+                    <span class="cyber-tag tag-cyan">Unity</span>
+                    <span class="cyber-tag tag-cyan">C#</span>
+                    <span class="cyber-tag">ProBuilder</span>
+                    <span class="cyber-tag">Itch.io</span>
                 </div>
 
-                <p class="paragraphText_New">
-                    Designed and published a 3D platformer on Itch.io. Implemented custom player movement with responsive controls, camera systems that follow and frame the action, and level designs sculpted with ProBuilder for rapid iteration.
+                <p class="cyber-body">
+                    Designed and shipped a 3D platformer on Itch.io with responsive custom player movement, smooth camera controllers, and 3D obstacle courses sculpted in ProBuilder.
                 </p>
 
-                <ul class="dossier-bullet-list">
-                    <li>Custom player movement controller with tuned physics parameters.</li>
-                    <li>Camera follow system with smooth damping and look-ahead.</li>
-                    <li>Level geometry built with ProBuilder for fast prototyping and iteration.</li>
-                </ul>
-                <p class="paragraphText_New" style="margin-top:14px;">
-                    <a href="https://github.com/shyamanimesh8182/3D-Platformer-Unity" target="_blank" rel="noopener">&gt; View Source Repository on GitHub &rarr;</a>
-                </p>
+                <a href="https://github.com/shyamanimesh8182/3D-Platformer-Unity" target="_blank" rel="noopener" class="repo-cta">
+                    View Repository on GitHub &rarr;
+                </a>
             </article>
 
-            <!-- PROJECT 4: DRONE SIMULATOR -->
-            <article id="proj-drone" class="dossier-card project-card" data-category="physics">
-                <div class="dossier-header">
+            <!-- PROJECT 4 -->
+            <article id="proj-drone" class="cyber-card project-card" data-category="physics">
+                <div class="card-top">
                     <div>
-                        <div class="dossier-id">// WEAPON_ID: RECON-01 // PHYSICS SIMULATION</div>
-                        <h2 class="dossier-title">Rigid-Body Drone Simulator</h2>
-                        <div class="dossier-subtitle">Unity &bull; Rigidbody Physics &bull; Force-Based Flight Model</div>
+                        <div class="card-code">SYS-04 // RECON PHYSICS</div>
+                        <h2 class="card-title">Rigid-Body Drone Simulator</h2>
+                        <div class="card-subtitle">Unity &bull; Rigidbody Physics &bull; Force-Based Flight Model</div>
                     </div>
-                    <div class="dossier-date">Completed</div>
+                    <span class="card-status">COMPLETED</span>
                 </div>
 
-                <div class="badge-group">
-                    <span class="term-badge term-badge-accent">Unity</span>
-                    <span class="term-badge">Rigidbody Physics</span>
-                    <span class="term-badge">Force Vectors</span>
-                    <span class="term-badge">Torque Simulation</span>
+                <div class="tag-row">
+                    <span class="cyber-tag tag-cyan">Unity</span>
+                    <span class="cyber-tag">Rigidbody Physics</span>
+                    <span class="cyber-tag">Force Vectors</span>
+                    <span class="cyber-tag">Torque Simulation</span>
                 </div>
 
-                <p class="paragraphText_New">
-                    Physics-based drone flight simulation using Rigidbody forces. Scripted upward force vectors simulate realistic lift, torque, and mass effects for authentic flight behavior — essential recon technology.
+                <p class="cyber-body">
+                    Physics-based drone flight simulation driven purely by Rigidbody forces and scripted upward thrust vectors to model lift, rotational torque, and mass inertia.
                 </p>
 
-                <ul class="dossier-bullet-list">
-                    <li><strong>Force-Based Flight:</strong> Upward thrust, directional torque, and gravitational pull create realistic flight dynamics.</li>
-                    <li><strong>Mass & Inertia:</strong> Realistic mass parameters affect acceleration, turning radius, and stability.</li>
-                    <li><strong>No Animation Hacks:</strong> Pure physics simulation — the drone flies because the math says it should.</li>
-                </ul>
-                <p class="paragraphText_New" style="margin-top:14px;">
-                    <a href="https://github.com/shyamanimesh8182/Basic-3D-Drone-Unity" target="_blank" rel="noopener">&gt; View Source Repository on GitHub &rarr;</a>
-                </p>
+                <a href="https://github.com/shyamanimesh8182/Basic-3D-Drone-Unity" target="_blank" rel="noopener" class="repo-cta">
+                    View Repository on GitHub &rarr;
+                </a>
             </article>
 
-            <!-- PROJECT 5: 2D PLATFORMER -->
-            <article id="proj-2d-platformer" class="dossier-card project-card" data-category="published">
-                <div class="dossier-header">
+            <!-- PROJECT 5 -->
+            <article id="proj-2d-platformer" class="cyber-card project-card" data-category="published">
+                <div class="card-top">
                     <div>
-                        <div class="dossier-id">// WEAPON_ID: DEPLOYED-02 // PUBLISHED</div>
-                        <h2 class="dossier-title">2D Platformer Game</h2>
-                        <div class="dossier-subtitle">Godot &bull; GDScript &mdash; Published on Itch.io</div>
+                        <div class="card-code">SYS-05 // DEPLOYED TITLE</div>
+                        <h2 class="card-title">2D Platformer Game</h2>
+                        <div class="card-subtitle">Godot &bull; GDScript &bull; Published on Itch.io</div>
                     </div>
-                    <div class="dossier-date">Deployed</div>
+                    <span class="card-status status-gold">PUBLISHED</span>
                 </div>
 
-                <div class="badge-group">
-                    <span class="term-badge term-badge-accent">Godot</span>
-                    <span class="term-badge">GDScript</span>
-                    <span class="term-badge term-badge-amber">PUBLISHED</span>
+                <div class="tag-row">
+                    <span class="cyber-tag tag-cyan">Godot</span>
+                    <span class="cyber-tag">GDScript</span>
+                    <span class="cyber-tag">Itch.io</span>
                 </div>
 
-                <p class="paragraphText_New">
-                    A 2D side-scrolling platformer built in Godot to explore an alternative engine ecosystem. Hierarchical scene-node structure organizes game states and runtime logic cleanly.
+                <p class="cyber-body">
+                    A 2D side-scrolling platformer built in Godot and GDScript, organizing game states and core runtime logic inside a clean hierarchical scene-node structure.
                 </p>
 
-                <ul class="dossier-bullet-list">
-                    <li>Hierarchical scene-node architecture for game state management.</li>
-                    <li>Custom movement mechanics and level design.</li>
-                    <li>Published and playable on Itch.io.</li>
-                </ul>
-                <p class="paragraphText_New" style="margin-top:14px;">
-                    <a href="https://github.com/shyamanimesh8182/godot-2D-platformer" target="_blank" rel="noopener">&gt; View Source Repository on GitHub &rarr;</a>
-                </p>
+                <a href="https://github.com/shyamanimesh8182/godot-2D-platformer" target="_blank" rel="noopener" class="repo-cta">
+                    View Repository on GitHub &rarr;
+                </a>
             </article>
         </section>
 
         <!-- =================================================================
-             TAB 3: EDUCATION & SKILLS (FIELD OPS)
+             TAB 3: TRAINING & TECH (EDUCATION, CERTS, SKILLS)
              ================================================================= -->
         <section id="Experience" class="content-section">
-            <div class="cli-header-bar">
-                <span class="cli-prompt-path">$ Bunker\FieldOps></span>
-                <span class="cli-prompt-cmd">cat training_records.log</span>
-            </div>
-
-            <div class="callout-box" style="margin-bottom:24px;">
-                <p class="paragraphText_New" style="margin:0; color:var(--term-amber);">
-                    <strong>Survivor Brief:</strong> Computer Science and Engineering student focused on game development. Hands-on experience building and publishing 2D and 3D games primarily in Unity and C#. Skilled in gameplay systems, AI navigation, event-driven architecture, and physics simulation. Currently strengthening C++ through game-AI projects.
-                </p>
-            </div>
-
-            <!-- EDUCATION 1 -->
-            <article class="experience-entry">
-                <div class="exp-header">
-                    <span class="exp-role">B.Tech — Computer Science and Engineering</span>
-                    <span class="dossier-date">2025 &ndash; 2029</span>
+            <div class="section-banner">
+                <div>
+                    <div class="section-kicker">COMBAT READINESS &amp; CREDENTIALS</div>
+                    <h1 class="section-heading">TRAINING &amp; TECH LOADOUT</h1>
                 </div>
-                <div class="exp-company">Siddhartha Academy of Higher Education &bull; Vijayawada</div>
-                <div class="exp-meta">STATUS: PURSUING &bull; ACTIVE TRAINING</div>
+                <div class="section-meta">B.TECH CSE // 2025–2029</div>
+            </div>
 
-                <ul class="dossier-bullet-list">
-                    <li>Currently pursuing B.Tech in Computer Science and Engineering.</li>
-                    <li>Focus areas: Game Development, Software Engineering, Data Structures & Algorithms.</li>
-                    <li>Building a foundation in systems programming and game architecture.</li>
+            <!-- EDUCATION -->
+            <article class="cyber-card">
+                <div class="card-top">
+                    <div>
+                        <div class="card-code">ACADEMY // HIGHER EDUCATION</div>
+                        <h2 class="card-title">B.Tech in Computer Science and Engineering</h2>
+                        <div class="card-subtitle">Siddhartha Academy of Higher Education, Vijayawada</div>
+                    </div>
+                    <span class="card-status status-active">2025 – 2029 // PURSUING</span>
+                </div>
+                <ul class="cyber-list">
+                    <li>Focused on Game Development, Gameplay Systems Architecture, and C++ Software Engineering.</li>
+                    <li>Building production-style AI navigation, state machines, and physics simulations alongside coursework.</li>
                 </ul>
             </article>
 
-            <!-- EDUCATION 2 -->
-            <article class="experience-entry">
-                <div class="exp-header">
-                    <span class="exp-role">Class XII — BIEAP (MPC)</span>
-                    <span class="dossier-date">2023 &ndash; 2025</span>
+            <article class="cyber-card">
+                <div class="card-top">
+                    <div>
+                        <div class="card-code">PRE-ACADEMY // BIEAP (MPC)</div>
+                        <h2 class="card-title">Class XII — Mathematics, Physics &amp; Chemistry</h2>
+                        <div class="card-subtitle">Sri Chaitanya Junior College, Vijayawada</div>
+                    </div>
+                    <span class="card-status status-gold">2023 – 2025 // 93.5%</span>
                 </div>
-                <div class="exp-company">Sri Chaitanya Junior College &bull; Vijayawada</div>
-                <div class="exp-meta">SCORE: 93.5% &bull; MATHEMATICS, PHYSICS, CHEMISTRY</div>
-
-                <ul class="dossier-bullet-list">
-                    <li>Scored 93.5% in Intermediate examinations (MPC stream).</li>
-                    <li>Strong analytical foundation in mathematics and physics.</li>
-                </ul>
+                <p class="cyber-body">Strong analytical foundation in vector mathematics, mechanics, and problem solving.</p>
             </article>
 
-            <!-- EDUCATION 3 -->
-            <article class="experience-entry">
-                <div class="exp-header">
-                    <span class="exp-role">Class X — CBSE</span>
-                    <span class="dossier-date">2022 &ndash; 2023</span>
+            <article class="cyber-card">
+                <div class="card-top">
+                    <div>
+                        <div class="card-code">FOUNDATION // CBSE</div>
+                        <h2 class="card-title">Class X</h2>
+                        <div class="card-subtitle">Dr. K.K.R.'s Gowtham International School, Vijayawada</div>
+                    </div>
+                    <span class="card-status">2022 – 2023 // 87%</span>
                 </div>
-                <div class="exp-company">Dr. K.K.R.'s Gowtham International School &bull; Vijayawada</div>
-                <div class="exp-meta">SCORE: 87% &bull; CBSE BOARD</div>
-
-                <ul class="dossier-bullet-list">
-                    <li>Scored 87% in CBSE Class X board examinations.</li>
-                </ul>
             </article>
 
             <!-- CERTIFICATIONS -->
-            <article class="dossier-card" style="margin-top:28px;">
-                <div class="dossier-header">
+            <article class="cyber-card card-crimson">
+                <div class="card-top">
                     <div>
-                        <div class="dossier-id">// CERTIFICATIONS & FIELD BADGES</div>
-                        <h2 class="dossier-title">Survival Certifications</h2>
+                        <div class="card-code">VERIFIED CREDENTIALS</div>
+                        <h2 class="card-title">Certifications</h2>
                     </div>
+                    <span class="card-status">2 BADGES</span>
                 </div>
-
-                <ul class="dossier-bullet-list">
-                    <li><strong>Oracle Badge of Completion:</strong> "AI for You: Training and Assessment" — machine learning, deep learning, generative AI workflows and ethics.</li>
-                    <li><strong>"Problem Solving through C":</strong> CodeTantra, Siddhartha Academy of Higher Education.</li>
+                <ul class="cyber-list">
+                    <li><strong>Oracle Badge of Completion:</strong> &ldquo;AI for You: Training and Assessment&rdquo; (Machine Learning, Deep Learning, Generative AI workflows &amp; ethics).</li>
+                    <li><strong>&ldquo;Problem Solving through C&rdquo;:</strong> CodeTantra, Siddhartha Academy of Higher Education.</li>
                 </ul>
             </article>
 
-            <!-- TECHNICAL SKILLS -->
-            <article class="dossier-card" style="margin-top:28px;">
-                <div class="dossier-header">
-                    <div>
-                        <div class="dossier-id">// TECHNICAL INVENTORY</div>
-                        <h2 class="dossier-title">Survival Toolkit</h2>
+            <!-- TECHNICAL LOADOUT -->
+            <div class="sub-heading" style="margin-top:28px;">Technical Loadout Matrix</div>
+            <div class="skills-grid">
+                <div class="skill-module">
+                    <h3 class="skill-module-title">PROGRAMMING LANGUAGES</h3>
+                    <div class="tag-row" style="margin:0;">
+                        <span class="cyber-tag tag-cyan">C#</span>
+                        <span class="cyber-tag tag-cyan">C++ (Intermediate)</span>
+                        <span class="cyber-tag">C (Basic)</span>
+                        <span class="cyber-tag">GDScript (Basic)</span>
                     </div>
                 </div>
 
-                <div class="dossier-section-label">Programming Languages</div>
-                <div class="badge-group">
-                    <span class="term-badge term-badge-accent">C# (Primary)</span>
-                    <span class="term-badge term-badge-accent">C++ (Intermediate)</span>
-                    <span class="term-badge">C (Basic)</span>
-                    <span class="term-badge">GDScript (Basic)</span>
+                <div class="skill-module">
+                    <h3 class="skill-module-title">ENGINES &amp; TOOLS</h3>
+                    <div class="tag-row" style="margin:0;">
+                        <span class="cyber-tag tag-cyan">Unity</span>
+                        <span class="cyber-tag">Godot (Basic)</span>
+                        <span class="cyber-tag">Visual Studio</span>
+                        <span class="cyber-tag">Git &amp; GitHub</span>
+                        <span class="cyber-tag">Itch.io</span>
+                    </div>
                 </div>
 
-                <div class="dossier-section-label">Game Engines & Tools</div>
-                <div class="badge-group">
-                    <span class="term-badge term-badge-accent">Unity</span>
-                    <span class="term-badge">Godot (Basic)</span>
-                    <span class="term-badge">Visual Studio</span>
-                    <span class="term-badge">Git & GitHub</span>
-                    <span class="term-badge">Itch.io</span>
+                <div class="skill-module">
+                    <h3 class="skill-module-title">GAME SYSTEMS &amp; AI</h3>
+                    <div class="tag-row" style="margin:0;">
+                        <span class="cyber-tag tag-crimson">Environment Query System</span>
+                        <span class="cyber-tag tag-cyan">State Machines</span>
+                        <span class="cyber-tag">NavMesh Pathfinding</span>
+                        <span class="cyber-tag">Event-Driven Architecture</span>
+                        <span class="cyber-tag">Object Pooling</span>
+                        <span class="cyber-tag">Rigidbody Physics</span>
+                    </div>
                 </div>
 
-                <div class="dossier-section-label">Game Systems & AI</div>
-                <div class="badge-group">
-                    <span class="term-badge term-badge-accent">Environment Query System (EQS)</span>
-                    <span class="term-badge term-badge-accent">State Machines</span>
-                    <span class="term-badge">NavMesh Pathfinding</span>
-                    <span class="term-badge">Event-Driven Architecture</span>
-                    <span class="term-badge">Object Pooling</span>
-                    <span class="term-badge">Rigidbody Physics</span>
+                <div class="skill-module">
+                    <h3 class="skill-module-title">SOFTWARE DESIGN</h3>
+                    <div class="tag-row" style="margin:0;">
+                        <span class="cyber-tag tag-cyan">Object-Oriented Design</span>
+                        <span class="cyber-tag">Abstract Interfaces</span>
+                        <span class="cyber-tag">Smart Pointers</span>
+                        <span class="cyber-tag">Factory Pattern</span>
+                    </div>
                 </div>
-
-                <div class="dossier-section-label">Software Design</div>
-                <div class="badge-group">
-                    <span class="term-badge">Object-Oriented Design</span>
-                    <span class="term-badge">Abstract Interfaces</span>
-                    <span class="term-badge">Smart Pointers</span>
-                    <span class="term-badge">Factory Pattern</span>
-                </div>
-            </article>
+            </div>
         </section>
 
         <!-- =================================================================
-             TAB 4: ABOUT ME (SURVIVOR)
+             TAB 4: OPERATIVE (ABOUT ME & RESUME)
              ================================================================= -->
         <section id="AboutMe" class="content-section">
-            <div class="cli-header-bar">
-                <span class="cli-prompt-path">$ Bunker\Survivor></span>
-                <span class="cli-prompt-cmd">cat survivor_dossier.log</span>
+            <div class="section-banner">
+                <div>
+                    <div class="section-kicker">OPERATIVE DOSSIER // PROFILE</div>
+                    <h1 class="section-heading">SHYAM ANIMESH</h1>
+                </div>
+                <div class="section-meta">VIJAYAWADA, INDIA</div>
             </div>
 
-            <!-- SURVIVOR PROFILE -->
-            <div class="speciman">
-                <div class="SpecimanStyle">
-                    <div style="background-image: url('./SiteAssets/survivor.png'); background-color: var(--term-surface);" class="SpecimanStyle-Image"></div>
-                    <div class="paragraphText" style="font-size:22px; color:var(--term-amber); font-family:var(--font-display);">SHYAM ANIMESH</div>
-                    <div class="paragraphText" style="font-size:15px; color:var(--term-amber-dim); font-family:var(--font-mono);">GAME DEV &bull; SURVIVAL ENGINEER</div>
-                </div>
-                <div class="SpecimanBio">
-                    <h2 class="dossier-title" style="margin-bottom:10px;">ABOUT // ANIMESH</h2>
-                    <p class="paragraphText_New">
-                        Shyam Animesh is a Computer Science and Engineering student and game developer driven by one mission: <em>build the systems that make games come alive</em>. With hands-on experience building and publishing 2D and 3D games primarily in Unity and C#, his work spans gameplay systems, AI navigation and behaviour, physics simulation, and event-driven architecture.
-                    </p>
-                    <p class="paragraphText_New">
-                        A huge fan of post-apocalyptic games — the kind where every resource matters, every decision counts, and survival isn't guaranteed. That philosophy carries into his code: lean systems, zero waste, clean architecture. Currently developing a zombie-themed tower defense game and strengthening C++ through game-AI projects, because in the wasteland, you need every tool in your arsenal.
-                    </p>
-                    <p class="paragraphText_New" style="color:var(--term-amber);">
-                        In the wasteland, builders are the ones who survive. And Animesh builds.
-                    </p>
-
-                    <!-- CORE SKILLS -->
-                    <div class="dossier-section-label" style="margin-top:14px;">Combat Readiness</div>
-                    <div class="badge-group">
-                        <span class="term-badge term-badge-accent">Unity</span>
-                        <span class="term-badge term-badge-accent">C# / C++</span>
-                        <span class="term-badge">Godot</span>
-                        <span class="term-badge">State Machines</span>
-                        <span class="term-badge">NavMesh AI</span>
-                        <span class="term-badge">Event-Driven Architecture</span>
-                        <span class="term-badge">Object Pooling</span>
-                        <span class="term-badge">Rigidbody Physics</span>
+            <div class="operative-card">
+                <div class="avatar-column">
+                    <div class="avatar-frame">
+                        <div class="avatar-img" style="background-image: url('./SiteAssets/survivor.png');"></div>
                     </div>
+                    <div class="operative-name">SHYAM ANIMESH</div>
+                    <div class="operative-class">CYBER SURVIVOR // GAME DEV</div>
                 </div>
-            </div>
 
-            <!-- RESUME DOWNLOAD -->
-            <div class="dossier-section-label" style="margin: 28px 0 10px 0;">Survivor Documentation</div>
-            <p class="paragraphText_New">
-                Access the official survivor dossier — a complete record of training, skills, and deployments.
-            </p>
+                <div>
+                    <div class="card-code">BIO-PROFILE // ACTIVE</div>
+                    <h2 class="card-title" style="margin-bottom:14px;">Building Resilient Systems for High-Stakes Worlds</h2>
+                    <p class="cyber-body">
+                        I am a Computer Science and Engineering student and game developer focused on building responsive, modular, and performance-conscious games. With hands-on experience shipping 2D and 3D titles in Unity (C#) and Godot, my core strengths lie in gameplay architecture, autonomous zombie AI (EQS &amp; NavMesh), state machines, and physics simulation.
+                    </p>
+                    <p class="cyber-body">
+                        Inspired by futuristic post-apocalyptic survival worlds, I treat code like combat gear: lean, modular, zero dead weight, and engineered not to break under pressure. Right now, I am developing a zombie tower defense game in Unity while sharpening my low-level C++ skills through game-AI projects.
+                    </p>
 
-            <div class="resume-matrix">
-                <div class="resume-card">
-                    <div>
-                        <div class="resume-card-header">
-                            <span class="resume-badge tech-badge">SURVIVOR DOSSIER</span>
-                            <span class="resume-meta">PDF</span>
-                        </div>
-                        <h3 class="resume-title">Complete Resume</h3>
-                        <p class="resume-desc">
-                            Full technical dossier covering education, projects, technical skills, certifications, and deployed game systems. For recruiters, engineers, and fellow survivors.
-                        </p>
-                    </div>
-                    <div class="ButtonWrapper" style="margin-top:10px;">
-                        <button class="IntroButtonStyle" id="ResumeBtn">
-                            <span class="ButtonText">GET DOSSIER</span>
+                    <div class="hero-actions" style="margin-top:20px;">
+                        <button class="cyber-btn cyber-btn-crimson" id="ResumeBtn">
+                            <span class="cyber-btn-text">DOWNLOAD RESUME (PDF)</span>
+                            <span class="cyber-btn-arrow">&darr;</span>
                         </button>
-                        <span class="HiddenText" id="downloadText"></span>
+                        <span class="engage-status" id="downloadText"></span>
                     </div>
                 </div>
             </div>
 
-            <!-- WASTELAND AI EASTER EGG -->
-            <div class="callout-box" style="margin-top:24px; cursor:pointer;" id="promptHeader" title="Click or Press Enter while on Survivor tab">
-                <p class="paragraphText_New" style="margin:0; font-size:15px; color:var(--term-amber);">
-                    $ Bunker\Survivor&gt; cat messageFromVault.txt <span class="blink-rapid" id="headerCursor" style="color:var(--term-amber-bright);">▄</span>
-                    <span style="font-size:11px; color:var(--term-amber-dim); margin-left:10px;">[PRESS ENTER OR CLICK TO DECRYPT]</span>
-                </p>
-            </div>
+            <!-- INTERACTIVE NEURAL TRANSMISSION -->
+            <div class="neural-transmission">
+                <div class="transmission-trigger" id="promptHeader" role="button" tabindex="0">
+                    <div>
+                        <div class="card-code" style="color:var(--cyber-crimson);">ENCRYPTED SIGNAL // NEURAL-LINK</div>
+                        <div class="card-title" style="font-size:18px;">Click to Decrypt Operative Manifesto</div>
+                    </div>
+                    <span class="cyber-btn cyber-btn-ghost" style="height:38px; padding:0 16px;">DECRYPT</span>
+                </div>
 
-            <div id="Message_From_Ada" style="display:none; margin-top:16px;">
-                <p class="paragraphText_New" id="line1">$ <span id="line1Text"></span><span class="blink-rapid" id="cursor1" style="color:var(--term-amber-bright); display:none;">▄</span></p>
-                <p class="paragraphText_New" id="line2">$ <span id="line2Text"></span><span class="blink-rapid" id="cursor2" style="color:var(--term-amber-bright); display:none;">▄</span></p>
-                <p class="paragraphText_New" id="line3">$ <span id="line3Text"></span><span class="blink-rapid" id="cursor3" style="color:var(--term-amber-bright); display:none;">▄</span></p>
-
-                <div class="callout-box" style="margin-top:14px; border-color:var(--term-amber);">
-                    <p class="paragraphText_New" style="color:var(--term-amber-bright); line-height:1.7;">
-                        <span id="typedMessage"></span><span class="blink-rapid" id="finalCursor" style="color:var(--term-amber-bright); display:none;">▄</span>
+                <div class="transmission-body" id="transmissionBody">
+                    <p>
+                        <strong>// TRANSMISSION VERIFIED</strong><br><br>
+                        Most people watch tutorials and stop at prototypes. I build to ship, break, profile, and rebuild until the underlying system makes total sense.<br><br>
+                        Whether it is scoring zombie targets with EQS, isolating state transitions with <code>std::unique_ptr</code> in C++, or tuning Rigidbody lift vectors for a recon drone, the goal stays the same:<br><br>
+                        <strong style="color:var(--cyber-cyan);">Learn &rarr; Build &rarr; Ship &rarr; Evolve.</strong>
                     </p>
                 </div>
             </div>
@@ -626,52 +581,36 @@
 
     </main>
 
-    <!-- FOOTER: STATUS & LINKS -->
-    <footer class="terminal-footer">
+    <!-- FOOTER -->
+    <footer class="cyber-footer">
         <div class="footer-inner">
-            <div class="cli-header-bar" style="margin-bottom:16px;">
-                <span class="cli-prompt-path">$ Bunker\Core></span>
-                <span class="cli-prompt-cmd">System --Status</span>
-            </div>
-
-            <div style="font-family:var(--font-display); font-size:22px; color:var(--term-amber); letter-spacing:1px; margin-bottom:8px;">
-                BUNKER STATUS REPORT
-            </div>
-
-            <div class="status-grid">
-                <div class="status-item">
-                    <div class="status-label">Radiation Level:</div>
-                    <div class="status-val">Moderate — Stay Alert ⚠</div>
+            <div class="footer-grid">
+                <div class="footer-stat">
+                    <div class="footer-stat-label">Combat Readiness</div>
+                    <div class="footer-stat-val">Unity &bull; C# &bull; C++</div>
                 </div>
-                <div class="status-item">
-                    <div class="status-label">Power Supply:</div>
-                    <div class="status-val">Generator Running ✓</div>
+                <div class="footer-stat">
+                    <div class="footer-stat-label">Current Deployment</div>
+                    <div class="footer-stat-val">Zombie Tower Defense</div>
                 </div>
-                <div class="status-item">
-                    <div class="status-label">Perimeter:</div>
-                    <div class="status-val">Secure — No Breaches ✓</div>
+                <div class="footer-stat">
+                    <div class="footer-stat-label">Base Sector</div>
+                    <div class="footer-stat-val">Vijayawada, Andhra Pradesh</div>
                 </div>
             </div>
 
-            <div style="font-family:var(--font-display); font-size:20px; color:var(--term-amber); letter-spacing:1px; margin-top:24px; margin-bottom:10px;">
-                COMMUNICATION CHANNELS
+            <div class="social-links">
+                <a href="mailto:shyamanimesh9419@gmail.com" class="social-chip">Email: shyamanimesh9419@gmail.com &rarr;</a>
+                <a href="https://github.com/shyamanimesh8182" target="_blank" rel="noopener" class="social-chip">GitHub &rarr;</a>
+                <a href="https://linkedin.com/in/shyam-animesh-a35534373" target="_blank" rel="noopener" class="social-chip">LinkedIn &rarr;</a>
             </div>
 
-            <div class="links-grid">
-                <a href="mailto:shyamanimesh9419@gmail.com">Email: shyamanimesh9419@gmail.com &rarr;</a>
-                <a href="https://github.com/shyamanimesh8182" target="_blank" rel="noopener">GitHub &rarr;</a>
-                <a href="https://linkedin.com/in/shyam-animesh-a35534373" target="_blank" rel="noopener">LinkedIn &rarr;</a>
-            </div>
-
-            <div style="margin-top:28px; font-family:var(--font-mono); font-size:12px; color:var(--term-amber-dim); text-align:center;">
-                &copy; 2026 Shyam Animesh // Built with raw HTML, CSS, JavaScript &amp; Post-Apocalyptic Determination.
-                <br>
-                <span style="font-size:10px; color:var(--term-amber-muted);">Design inspired by <a href="https://github.com/hemanth2410/PortfolioWebsite" target="_blank" rel="noopener" style="color:var(--term-amber-dim);">hemanth2410/PortfolioWebsite</a> — used with permission.</span>
+            <div class="footer-copy">
+                &copy; 2026 Shyam Animesh // Cyber Survivor Portfolio
             </div>
         </div>
     </footer>
 
-    <!-- RUNTIME SCRIPT -->
     <script src="./terminal.js"></script>
 </body>
 </html>
