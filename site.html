@@ -229,7 +229,7 @@
 
             <!-- FILTERS -->
             <div class="arsenal-toolbar">
-                <span style="font-family:var(--font-ui); font-size:12px; letter-spacing:1.5px; color:var(--cyber-cyan); font-weight:700;">FILTER LOADOUT:</span>
+                <span style="font-family:var(--font-ui); font-size:12px; letter-spacing:1.5px; color:var(--cyber-cyan); font-weight:700;">FILTER LOADOUT // HOVER OR CLICK ANY CARD:</span>
                 <div class="filter-bar">
                     <button class="filter-btn active" data-filter="all">ALL SYSTEMS (5)</button>
                     <button class="filter-btn" data-filter="ai">AI &amp; GAMEPLAY (2)</button>
@@ -238,169 +238,293 @@
                 </div>
             </div>
 
-            <!-- PROJECT 1 -->
-            <article id="proj-zombie-td" class="cyber-card card-crimson project-card" data-category="ai">
-                <div class="card-top">
-                    <div>
-                        <div class="card-code">SYS-01 // PRIMARY COMBAT ARCHITECTURE</div>
-                        <h2 class="card-title">Zombie Tower Defense Game</h2>
-                        <div class="card-subtitle">Unity &bull; C# &bull; EQS &bull; NavMesh &bull; Event Bus</div>
+            <!-- ANIMATED PICTURE CARDS GRID -->
+            <div class="arsenal-grid">
+
+                <!-- CARD 1: ZOMBIE TOWER DEFENSE -->
+                <article id="proj-zombie-td" class="project-pic-card card-crimson project-card" data-category="ai" data-project="zombie-td" tabindex="0" role="button" aria-label="Open Zombie Tower Defense animated scene">
+                    <div class="scene-viewport">
+                        <svg viewBox="0 0 400 240" class="project-svg" aria-hidden="true">
+                            <defs>
+                                <linearGradient id="bg-ztd" x1="0" y1="0" x2="1" y2="1">
+                                    <stop offset="0%" stop-color="#090b12"/>
+                                    <stop offset="100%" stop-color="#190810"/>
+                                </linearGradient>
+                            </defs>
+                            <rect width="400" height="240" fill="url(#bg-ztd)"/>
+                            <!-- NavMesh Grid -->
+                            <g stroke="rgba(0,240,255,0.12)" stroke-width="1">
+                                <line x1="0" y1="60" x2="400" y2="60"/><line x1="0" y1="120" x2="400" y2="120"/><line x1="0" y1="180" x2="400" y2="180"/>
+                                <line x1="80" y1="0" x2="80" y2="240"/><line x1="160" y1="0" x2="160" y2="240"/><line x1="240" y1="0" x2="240" y2="240"/><line x1="320" y1="0" x2="320" y2="240"/>
+                            </g>
+                            <!-- NavMesh Path -->
+                            <polyline points="20,175 130,175 165,115 270,115 310,65 385,65" fill="none" stroke="rgba(0,240,255,0.28)" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+                            <polyline points="20,175 130,175 165,115 270,115 310,65 385,65" fill="none" stroke="#00f0ff" stroke-width="2" stroke-dasharray="8 6" class="anim-dash"/>
+                            <!-- Defense Tower -->
+                            <g transform="translate(115, 72)">
+                                <polygon points="0,-24 22,-11 22,13 0,26 -22,13 -22,-11" fill="#101826" stroke="#00f0ff" stroke-width="2"/>
+                                <circle cx="0" cy="1" r="10" fill="#06070a" stroke="#00f0ff" stroke-width="1.5"/>
+                                <g class="anim-turret">
+                                    <rect x="-3" y="-2" width="28" height="5" fill="#00f0ff"/>
+                                </g>
+                            </g>
+                            <!-- Plasma Projectiles -->
+                            <circle cx="145" cy="76" r="4" fill="#00f0ff" class="anim-bolt-1"/>
+                            <circle cx="145" cy="76" r="3.5" fill="#00f0ff" class="anim-bolt-2"/>
+                            <!-- EQS Target Reticle -->
+                            <g class="anim-reticle" transform="translate(230, 115)">
+                                <circle r="20" fill="none" stroke="#ff1e42" stroke-width="1.5" stroke-dasharray="5 4"/>
+                                <line x1="-26" y1="0" x2="-14" y2="0" stroke="#ff1e42" stroke-width="1.5"/>
+                                <line x1="14" y1="0" x2="26" y2="0" stroke="#ff1e42" stroke-width="1.5"/>
+                                <line x1="0" y1="-26" x2="0" y2="-14" stroke="#ff1e42" stroke-width="1.5"/>
+                                <line x1="0" y1="14" x2="0" y2="26" stroke="#ff1e42" stroke-width="1.5"/>
+                            </g>
+                            <!-- Incoming Zombie Wave -->
+                            <g class="anim-zombie-1">
+                                <polygon points="230,103 240,115 230,127 220,115" fill="#ff1e42" stroke="#ffffff" stroke-width="1"/>
+                            </g>
+                            <g class="anim-zombie-2">
+                                <polygon points="285,103 295,115 285,127 275,115" fill="#ff1e42" opacity="0.85"/>
+                            </g>
+                            <g class="anim-zombie-3">
+                                <polygon points="85,163 95,175 85,187 75,175" fill="#ff1e42" opacity="0.7"/>
+                            </g>
+                            <!-- HUD Tag -->
+                            <text x="16" y="26" fill="#00f0ff" font-family="Orbitron, sans-serif" font-size="10" font-weight="700" letter-spacing="1.5">EQS + NAVMESH // LIVE WAVE</text>
+                        </svg>
+                        <div class="scene-sweep"></div>
+                        <div class="scene-hover-bar">
+                            <span>Autonomous zombie AI, EQS scoring &amp; object pooling</span>
+                            <span class="scene-open-cue">OPEN SCENE &raquo;</span>
+                        </div>
                     </div>
-                    <span class="card-status status-active">IN DEVELOPMENT</span>
-                </div>
-
-                <div class="tag-row">
-                    <span class="cyber-tag tag-cyan">Unity</span>
-                    <span class="cyber-tag tag-cyan">C#</span>
-                    <span class="cyber-tag tag-crimson">Environment Query System</span>
-                    <span class="cyber-tag">NavMesh Agent</span>
-                    <span class="cyber-tag">State Machines</span>
-                    <span class="cyber-tag">Object Pooling</span>
-                </div>
-
-                <p class="cyber-body">
-                    A zombie-themed tower defense game where players defend against waves of the undead. Built around modular game architecture: tactical AI scoring, dynamic navigation, decoupled event messaging, and zero-allocation pooling.
-                </p>
-
-                <div class="sub-heading">Execution Pipeline</div>
-                <div class="pipeline-track">
-                    <span class="pipe-node">Wave Spawner</span>
-                    <span class="pipe-arrow">&rarr;</span>
-                    <span class="pipe-node">Object Pool</span>
-                    <span class="pipe-arrow">&rarr;</span>
-                    <span class="pipe-node">EQS Scoring</span>
-                    <span class="pipe-arrow">&rarr;</span>
-                    <span class="pipe-node highlight">NavMesh Pathfinding</span>
-                    <span class="pipe-arrow">&rarr;</span>
-                    <span class="pipe-node">FSM (Idle/Chase/Attack)</span>
-                    <span class="pipe-arrow">&rarr;</span>
-                    <span class="pipe-node">Event Bus</span>
-                    <span class="pipe-arrow">&rarr;</span>
-                    <span class="pipe-node">HUD Telemetry</span>
-                </div>
-
-                <div class="sub-heading">Engineering Decisions</div>
-                <ul class="cyber-list">
-                    <li><strong>EQS Target Scoring:</strong> Zombies evaluate surrounding targets and positions to pick optimal attack vectors.</li>
-                    <li><strong>NavMesh Surface:</strong> Dynamic pathfinding grid adapting to placed defenses and terrain obstacles.</li>
-                    <li><strong>State Machine Pattern:</strong> Clean behavior isolation (Idle, Chase, Attack) for rapid enemy and tower expansion.</li>
-                    <li><strong>Event-Driven Architecture:</strong> Zero direct coupling between wave managers, towers, enemies, and UI.</li>
-                    <li><strong>Object Pooling:</strong> Reuses zombie and projectile instances to prevent runtime garbage collection stutters.</li>
-                </ul>
-            </article>
-
-            <!-- PROJECT 2 -->
-            <article id="proj-state-machine" class="cyber-card project-card" data-category="ai">
-                <div class="card-top">
-                    <div>
-                        <div class="card-code">SYS-02 // LOW-LEVEL C++ AI</div>
-                        <h2 class="card-title">Console State Machine</h2>
-                        <div class="card-subtitle">C++ &bull; Abstract Interfaces &bull; std::unique_ptr &bull; Factory Pattern</div>
+                    <div class="pic-card-body">
+                        <div class="pic-card-top">
+                            <span class="card-code">SYS-01 // UNITY C#</span>
+                            <span class="card-status status-active">IN DEV</span>
+                        </div>
+                        <h2 class="pic-card-title">Zombie Tower Defense</h2>
+                        <div class="tag-row" style="margin:8px 0 0 0;">
+                            <span class="cyber-tag tag-cyan">Unity</span>
+                            <span class="cyber-tag tag-crimson">EQS AI</span>
+                            <span class="cyber-tag">NavMesh</span>
+                        </div>
                     </div>
-                    <span class="card-status">COMPLETED</span>
-                </div>
+                </article>
 
-                <div class="tag-row">
-                    <span class="cyber-tag tag-cyan">C++</span>
-                    <span class="cyber-tag">State Machine</span>
-                    <span class="cyber-tag">Abstract Interfaces</span>
-                    <span class="cyber-tag">std::unique_ptr</span>
-                </div>
-
-                <p class="cyber-body">
-                    Extensible state machine architecture in C++ featuring Idle, Follow, Attack, and Quit states. Built with an abstract state interface, factory instantiation, and deterministic smart-pointer ownership.
-                </p>
-
-                <ul class="cyber-list">
-                    <li><strong>Ownership Semantics:</strong> <code>std::unique_ptr</code> guarantees leak-free state transitions.</li>
-                    <li><strong>Separated Responsibilities:</strong> States compute next-state intent, the machine handles transitions, and a single input layer updates shared context flags.</li>
-                    <li><strong>Forced Transitions:</strong> Supports immediate overrides (quit, mission failed) with full mission-outcome reporting.</li>
-                </ul>
-
-                <a href="https://github.com/shyamanimesh8182/Console_StateMachine_CPP" target="_blank" rel="noopener" class="repo-cta">
-                    View Repository on GitHub &rarr;
-                </a>
-            </article>
-
-            <!-- PROJECT 3 -->
-            <article id="proj-3d-platformer" class="cyber-card project-card" data-category="published">
-                <div class="card-top">
-                    <div>
-                        <div class="card-code">SYS-03 // DEPLOYED TITLE</div>
-                        <h2 class="card-title">3D Platformer Game</h2>
-                        <div class="card-subtitle">Unity &bull; C# &bull; ProBuilder &bull; Published on Itch.io</div>
+                <!-- CARD 2: CONSOLE STATE MACHINE -->
+                <article id="proj-state-machine" class="project-pic-card project-card" data-category="ai" data-project="state-machine" tabindex="0" role="button" aria-label="Open Console State Machine animated scene">
+                    <div class="scene-viewport">
+                        <svg viewBox="0 0 400 240" class="project-svg" aria-hidden="true">
+                            <rect width="400" height="240" fill="#080b12"/>
+                            <!-- Connection Edges -->
+                            <g stroke="rgba(0,240,255,0.28)" stroke-width="2" fill="none">
+                                <path d="M 90,120 L 175,65"/>
+                                <path d="M 175,65 L 285,120"/>
+                                <path d="M 285,120 L 175,175"/>
+                                <path d="M 175,175 L 90,120"/>
+                                <path d="M 285,120 L 345,120" stroke="rgba(255,30,66,0.45)" stroke-dasharray="4 4"/>
+                            </g>
+                            <!-- Animated Transition Pulse -->
+                            <circle r="5" fill="#00f0ff" class="anim-fsm-token"/>
+                            <!-- State Nodes -->
+                            <g transform="translate(80, 120)">
+                                <polygon points="0,-24 34,-12 34,12 0,24 -34,12 -34,-12" fill="#0d1420" stroke="#00f0ff" stroke-width="2" class="anim-node-1"/>
+                                <text x="0" y="4" text-anchor="middle" fill="#f1f5f9" font-family="Orbitron, sans-serif" font-size="10" font-weight="700">IDLE</text>
+                            </g>
+                            <g transform="translate(185, 62)">
+                                <polygon points="0,-24 38,-12 38,12 0,24 -38,12 -38,-12" fill="#0d1420" stroke="#00f0ff" stroke-width="2" class="anim-node-2"/>
+                                <text x="0" y="4" text-anchor="middle" fill="#f1f5f9" font-family="Orbitron, sans-serif" font-size="10" font-weight="700">FOLLOW</text>
+                            </g>
+                            <g transform="translate(290, 120)">
+                                <polygon points="0,-24 38,-12 38,12 0,24 -38,12 -38,-12" fill="#1a0b12" stroke="#ff1e42" stroke-width="2" class="anim-node-3"/>
+                                <text x="0" y="4" text-anchor="middle" fill="#ff1e42" font-family="Orbitron, sans-serif" font-size="10" font-weight="700">ATTACK</text>
+                            </g>
+                            <g transform="translate(185, 178)">
+                                <polygon points="0,-22 34,-11 34,11 0,22 -34,11 -34,-11" fill="#0d1420" stroke="#94a3b8" stroke-width="1.5"/>
+                                <text x="0" y="4" text-anchor="middle" fill="#94a3b8" font-family="Orbitron, sans-serif" font-size="10" font-weight="700">QUIT</text>
+                            </g>
+                            <text x="16" y="26" fill="#00f0ff" font-family="Orbitron, sans-serif" font-size="10" font-weight="700" letter-spacing="1.5">C++ // std::unique_ptr FSM</text>
+                        </svg>
+                        <div class="scene-sweep"></div>
+                        <div class="scene-hover-bar">
+                            <span>Abstract state interfaces &amp; smart-pointer transitions</span>
+                            <span class="scene-open-cue">OPEN SCENE &raquo;</span>
+                        </div>
                     </div>
-                    <span class="card-status status-gold">PUBLISHED</span>
-                </div>
-
-                <div class="tag-row">
-                    <span class="cyber-tag tag-cyan">Unity</span>
-                    <span class="cyber-tag tag-cyan">C#</span>
-                    <span class="cyber-tag">ProBuilder</span>
-                    <span class="cyber-tag">Itch.io</span>
-                </div>
-
-                <p class="cyber-body">
-                    Designed and shipped a 3D platformer on Itch.io with responsive custom player movement, smooth camera controllers, and 3D obstacle courses sculpted in ProBuilder.
-                </p>
-
-                <a href="https://github.com/shyamanimesh8182/3D-Platformer-Unity" target="_blank" rel="noopener" class="repo-cta">
-                    View Repository on GitHub &rarr;
-                </a>
-            </article>
-
-            <!-- PROJECT 4 -->
-            <article id="proj-drone" class="cyber-card project-card" data-category="physics">
-                <div class="card-top">
-                    <div>
-                        <div class="card-code">SYS-04 // RECON PHYSICS</div>
-                        <h2 class="card-title">Rigid-Body Drone Simulator</h2>
-                        <div class="card-subtitle">Unity &bull; Rigidbody Physics &bull; Force-Based Flight Model</div>
+                    <div class="pic-card-body">
+                        <div class="pic-card-top">
+                            <span class="card-code">SYS-02 // C++</span>
+                            <span class="card-status">COMPLETED</span>
+                        </div>
+                        <h2 class="pic-card-title">Console State Machine</h2>
+                        <div class="tag-row" style="margin:8px 0 0 0;">
+                            <span class="cyber-tag tag-cyan">C++</span>
+                            <span class="cyber-tag">unique_ptr</span>
+                            <span class="cyber-tag">Factory</span>
+                        </div>
                     </div>
-                    <span class="card-status">COMPLETED</span>
-                </div>
+                </article>
 
-                <div class="tag-row">
-                    <span class="cyber-tag tag-cyan">Unity</span>
-                    <span class="cyber-tag">Rigidbody Physics</span>
-                    <span class="cyber-tag">Force Vectors</span>
-                    <span class="cyber-tag">Torque Simulation</span>
-                </div>
-
-                <p class="cyber-body">
-                    Physics-based drone flight simulation driven purely by Rigidbody forces and scripted upward thrust vectors to model lift, rotational torque, and mass inertia.
-                </p>
-
-                <a href="https://github.com/shyamanimesh8182/Basic-3D-Drone-Unity" target="_blank" rel="noopener" class="repo-cta">
-                    View Repository on GitHub &rarr;
-                </a>
-            </article>
-
-            <!-- PROJECT 5 -->
-            <article id="proj-2d-platformer" class="cyber-card project-card" data-category="published">
-                <div class="card-top">
-                    <div>
-                        <div class="card-code">SYS-05 // DEPLOYED TITLE</div>
-                        <h2 class="card-title">2D Platformer Game</h2>
-                        <div class="card-subtitle">Godot &bull; GDScript &bull; Published on Itch.io</div>
+                <!-- CARD 3: 3D PLATFORMER -->
+                <article id="proj-3d-platformer" class="project-pic-card project-card" data-category="published" data-project="3d-platformer" tabindex="0" role="button" aria-label="Open 3D Platformer animated scene">
+                    <div class="scene-viewport">
+                        <svg viewBox="0 0 400 240" class="project-svg" aria-hidden="true">
+                            <rect width="400" height="240" fill="#070a12"/>
+                            <!-- Perspective Grid Floor -->
+                            <g stroke="rgba(0,240,255,0.12)" stroke-width="1">
+                                <line x1="0" y1="210" x2="400" y2="210"/>
+                                <line x1="40" y1="240" x2="150" y2="150"/>
+                                <line x1="200" y1="240" x2="200" y2="150"/>
+                                <line x1="360" y1="240" x2="250" y2="150"/>
+                            </g>
+                            <!-- 3D Isometric ProBuilder Blocks -->
+                            <g>
+                                <!-- Block 1 -->
+                                <polygon points="55,165 110,145 155,165 100,185" fill="#132238" stroke="#00f0ff" stroke-width="1.5"/>
+                                <polygon points="55,165 100,185 100,208 55,188" fill="#0c1524" stroke="#00f0ff" stroke-width="1"/>
+                                <polygon points="100,185 155,165 155,188 100,208" fill="#08101c" stroke="#00f0ff" stroke-width="1"/>
+                            </g>
+                            <g class="anim-float-plat">
+                                <!-- Floating Mid Block -->
+                                <polygon points="165,125 215,107 255,125 205,143" fill="#1b2a42" stroke="#00f0ff" stroke-width="1.5"/>
+                                <polygon points="165,125 205,143 205,160 165,142" fill="#0e1828" stroke="#00f0ff" stroke-width="1"/>
+                                <polygon points="205,143 255,125 255,142 205,160" fill="#09111d" stroke="#00f0ff" stroke-width="1"/>
+                            </g>
+                            <g>
+                                <!-- Goal Platform -->
+                                <polygon points="275,98 330,78 370,98 315,118" fill="#26101c" stroke="#ff1e42" stroke-width="1.5"/>
+                                <polygon points="275,98 315,118 315,136 275,116" fill="#180912" stroke="#ff1e42" stroke-width="1"/>
+                                <polygon points="315,118 370,98 370,116 315,136" fill="#11060c" stroke="#ff1e42" stroke-width="1"/>
+                                <!-- Goal Crystal -->
+                                <polygon points="322,52 332,70 322,88 312,70" fill="#ff1e42" class="anim-crystal"/>
+                            </g>
+                            <!-- Animated Jumping Player -->
+                            <g class="anim-jumper-3d">
+                                <rect x="95" y="138" width="18" height="18" fill="#00f0ff" stroke="#ffffff" stroke-width="1.5"/>
+                            </g>
+                            <text x="16" y="26" fill="#f5b700" font-family="Orbitron, sans-serif" font-size="10" font-weight="700" letter-spacing="1.5">UNITY 3D // PROBUILDER LEVEL</text>
+                        </svg>
+                        <div class="scene-sweep"></div>
+                        <div class="scene-hover-bar">
+                            <span>Custom movement, camera rig &amp; ProBuilder 3D levels</span>
+                            <span class="scene-open-cue">OPEN SCENE &raquo;</span>
+                        </div>
                     </div>
-                    <span class="card-status status-gold">PUBLISHED</span>
-                </div>
+                    <div class="pic-card-body">
+                        <div class="pic-card-top">
+                            <span class="card-code">SYS-03 // UNITY 3D</span>
+                            <span class="card-status status-gold">PUBLISHED</span>
+                        </div>
+                        <h2 class="pic-card-title">3D Platformer Game</h2>
+                        <div class="tag-row" style="margin:8px 0 0 0;">
+                            <span class="cyber-tag tag-cyan">Unity</span>
+                            <span class="cyber-tag">ProBuilder</span>
+                            <span class="cyber-tag">Itch.io</span>
+                        </div>
+                    </div>
+                </article>
 
-                <div class="tag-row">
-                    <span class="cyber-tag tag-cyan">Godot</span>
-                    <span class="cyber-tag">GDScript</span>
-                    <span class="cyber-tag">Itch.io</span>
-                </div>
+                <!-- CARD 4: RIGID-BODY DRONE SIMULATOR -->
+                <article id="proj-drone" class="project-pic-card project-card" data-category="physics" data-project="drone" tabindex="0" role="button" aria-label="Open Rigid-Body Drone Simulator animated scene">
+                    <div class="scene-viewport">
+                        <svg viewBox="0 0 400 240" class="project-svg" aria-hidden="true">
+                            <rect width="400" height="240" fill="#070a10"/>
+                            <!-- Altitude Horizon Lines -->
+                            <g stroke="rgba(0,240,255,0.16)" stroke-width="1" stroke-dasharray="4 6">
+                                <line x1="30" y1="80" x2="370" y2="80"/>
+                                <line x1="30" y1="160" x2="370" y2="160"/>
+                            </g>
+                            <!-- Drone Assembly -->
+                            <g class="anim-drone-hover" transform="translate(200, 120)">
+                                <!-- Upward Thrust Vector Arrows -->
+                                <g class="anim-thrust">
+                                    <line x1="-65" y1="-16" x2="-65" y2="-52" stroke="#00f0ff" stroke-width="2"/>
+                                    <polygon points="-65,-58 -70,-48 -60,-48" fill="#00f0ff"/>
+                                    <line x1="65" y1="-16" x2="65" y2="-52" stroke="#00f0ff" stroke-width="2"/>
+                                    <polygon points="65,-58 60,-48 70,-48" fill="#00f0ff"/>
+                                </g>
+                                <!-- Gravity Vector -->
+                                <line x1="0" y1="22" x2="0" y2="54" stroke="#ff1e42" stroke-width="2"/>
+                                <polygon points="0,60 -5,50 5,50" fill="#ff1e42"/>
+                                <!-- Drone Arms & Chassis -->
+                                <line x1="-65" y1="-8" x2="65" y2="-8" stroke="#94a3b8" stroke-width="4"/>
+                                <polygon points="-28,-16 28,-16 38,0 24,16 -24,16 -38,0" fill="#111827" stroke="#00f0ff" stroke-width="2"/>
+                                <circle cx="0" cy="0" r="6" fill="#ff1e42"/>
+                                <!-- Spinning Rotors -->
+                                <ellipse cx="-65" cy="-12" rx="28" ry="4" fill="rgba(0,240,255,0.45)" class="anim-rotor"/>
+                                <ellipse cx="65" cy="-12" rx="28" ry="4" fill="rgba(0,240,255,0.45)" class="anim-rotor"/>
+                            </g>
+                            <text x="16" y="26" fill="#00f0ff" font-family="Orbitron, sans-serif" font-size="10" font-weight="700" letter-spacing="1.5">RIGIDBODY // LIFT + TORQUE VECTORS</text>
+                        </svg>
+                        <div class="scene-sweep"></div>
+                        <div class="scene-hover-bar">
+                            <span>Physics-based lift, torque &amp; mass flight simulation</span>
+                            <span class="scene-open-cue">OPEN SCENE &raquo;</span>
+                        </div>
+                    </div>
+                    <div class="pic-card-body">
+                        <div class="pic-card-top">
+                            <span class="card-code">SYS-04 // UNITY PHYSICS</span>
+                            <span class="card-status">COMPLETED</span>
+                        </div>
+                        <h2 class="pic-card-title">Rigid-Body Drone Simulator</h2>
+                        <div class="tag-row" style="margin:8px 0 0 0;">
+                            <span class="cyber-tag tag-cyan">Unity</span>
+                            <span class="cyber-tag">Rigidbody</span>
+                            <span class="cyber-tag">Forces</span>
+                        </div>
+                    </div>
+                </article>
 
-                <p class="cyber-body">
-                    A 2D side-scrolling platformer built in Godot and GDScript, organizing game states and core runtime logic inside a clean hierarchical scene-node structure.
-                </p>
+                <!-- CARD 5: 2D PLATFORMER (GODOT) -->
+                <article id="proj-2d-platformer" class="project-pic-card project-card" data-category="published" data-project="2d-platformer" tabindex="0" role="button" aria-label="Open 2D Platformer animated scene">
+                    <div class="scene-viewport">
+                        <svg viewBox="0 0 400 240" class="project-svg" aria-hidden="true">
+                            <rect width="400" height="240" fill="#080b14"/>
+                            <!-- Parallax Cyber Skyline -->
+                            <g fill="rgba(0,240,255,0.06)">
+                                <rect x="20" y="90" width="38" height="120"/>
+                                <rect x="75" y="65" width="48" height="145"/>
+                                <rect x="155" y="105" width="35" height="105"/>
+                                <rect x="230" y="55" width="52" height="155"/>
+                                <rect x="315" y="85" width="45" height="125"/>
+                            </g>
+                            <!-- 2D Platforms -->
+                            <rect x="20" y="185" width="130" height="12" fill="#132238" stroke="#00f0ff" stroke-width="1.5"/>
+                            <rect x="175" y="145" width="95" height="12" fill="#132238" stroke="#00f0ff" stroke-width="1.5"/>
+                            <rect x="290" y="110" width="90" height="12" fill="#26101c" stroke="#ff1e42" stroke-width="1.5"/>
+                            <!-- Collectible Energy Orbs -->
+                            <circle cx="222" cy="126" r="6" fill="#f5b700" class="anim-orb"/>
+                            <circle cx="335" cy="90" r="7" fill="#ff1e42" class="anim-orb"/>
+                            <!-- 2D Runner Character -->
+                            <g class="anim-runner-2d">
+                                <rect x="64" y="160" width="16" height="24" fill="#00f0ff" stroke="#ffffff" stroke-width="1.5"/>
+                                <rect x="72" y="164" width="8" height="4" fill="#06070a"/>
+                            </g>
+                            <text x="16" y="26" fill="#f5b700" font-family="Orbitron, sans-serif" font-size="10" font-weight="700" letter-spacing="1.5">GODOT // 2D SCENE-NODE TREE</text>
+                        </svg>
+                        <div class="scene-sweep"></div>
+                        <div class="scene-hover-bar">
+                            <span>2D side-scrolling action with Godot scene-node tree</span>
+                            <span class="scene-open-cue">OPEN SCENE &raquo;</span>
+                        </div>
+                    </div>
+                    <div class="pic-card-body">
+                        <div class="pic-card-top">
+                            <span class="card-code">SYS-05 // GODOT</span>
+                            <span class="card-status status-gold">PUBLISHED</span>
+                        </div>
+                        <h2 class="pic-card-title">2D Platformer Game</h2>
+                        <div class="tag-row" style="margin:8px 0 0 0;">
+                            <span class="cyber-tag tag-cyan">Godot</span>
+                            <span class="cyber-tag">GDScript</span>
+                            <span class="cyber-tag">Itch.io</span>
+                        </div>
+                    </div>
+                </article>
 
-                <a href="https://github.com/shyamanimesh8182/godot-2D-platformer" target="_blank" rel="noopener" class="repo-cta">
-                    View Repository on GitHub &rarr;
-                </a>
-            </article>
+            </div>
         </section>
 
         <!-- =================================================================
@@ -610,6 +734,35 @@
             </div>
         </div>
     </footer>
+
+    <!-- ANIMATED OPENING SCENE MODAL -->
+    <div class="scene-modal-backdrop" id="sceneModal" aria-hidden="true">
+        <div class="scene-modal-shell" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+            <div class="hud-corner hud-tl"></div>
+            <div class="hud-corner hud-tr"></div>
+            <div class="hud-corner hud-bl"></div>
+            <div class="hud-corner hud-br"></div>
+
+            <div class="scene-modal-header">
+                <div>
+                    <div class="card-code" id="modalCode">SYS-01</div>
+                    <h2 class="card-title" id="modalTitle">Project Title</h2>
+                </div>
+                <button class="scene-close-btn" id="closeSceneModal" aria-label="Close scene">&times;</button>
+            </div>
+
+            <div class="scene-modal-stage" id="modalStage">
+                <!-- Animated SVG injected smoothly on open -->
+            </div>
+
+            <div class="scene-modal-details">
+                <div class="tag-row" id="modalTags"></div>
+                <p class="cyber-body" id="modalSummary"></p>
+                <ul class="cyber-list" id="modalHighlights"></ul>
+                <div class="scene-modal-actions" id="modalActions"></div>
+            </div>
+        </div>
+    </div>
 
     <script src="./terminal.js"></script>
 </body>
